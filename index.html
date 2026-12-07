@@ -27,7 +27,7 @@ button{font:inherit}
 .brand span{color:var(--cyan)}
 .navlinks{display:flex;gap:27px;align-items:center}
 .navlinks a{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:#a8b3c8;transition:.25s}
-.navlinks a:hover{color:white;text-shadow:0 0 14px var(--blue)}
+.navlinks a:hover,.navlinks a.active{color:white;text-shadow:0 0 14px var(--blue)}
 .nav-cta{padding:9px 14px;border:1px solid rgba(105,240,255,.45);color:var(--cyan)!important;border-radius:3px}
 .menu{display:none;background:transparent;border:1px solid var(--line);color:white;padding:8px 11px}
 .hero{min-height:790px;padding:160px 0 100px;display:grid;grid-template-columns:1.25fr .75fr;gap:60px;align-items:center;position:relative}
@@ -135,7 +135,7 @@ footer{padding:28px 0 35px;display:flex;justify-content:space-between;gap:15px;c
 <div class="scroll-progress" id="progress"></div><div class="noise-grid"></div><div class="cursor-glow" id="glow"></div>
 <header><div class="wrap nav">
 <a class="brand" href="#home">VG<span>.EXE</span></a>
-<nav class="navlinks" id="navlinks"><a href="#about">Sobre</a><a href="#projects">Projetos</a><a href="#now">Agora</a><a href="#skills">Skills</a><a href="#education">Formação</a><a class="nav-cta" href="#contact">Contato ↗</a></nav>
+<nav class="navlinks" id="navlinks"><a href="#about">Sobre</a><a href="#projects">Projetos</a><a href="#approach">Como trabalho</a><a href="#now">Agora</a><a href="#skills">Skills</a><a href="#education">Formação</a><a class="nav-cta" href="#contact">Contato ↗</a></nav>
 <button class="menu" id="menu" aria-label="Abrir menu" aria-expanded="false">☰</button>
 </div></header>
 <main id="home">
@@ -180,7 +180,7 @@ footer{padding:28px 0 35px;display:flex;justify-content:space-between;gap:15px;c
 </div></div>
 </div></section>
 <section id="now"><div class="wrap">
-<div class="section-top reveal"><div><div class="index">03 / CURRENT STATUS</div><h2>Agora</h2></div><p class="section-desc">O que faz parte do meu foco neste momento.</p></div>
+<div class="section-top reveal"><div><div class="index">04 / CURRENT STATUS</div><h2>Agora</h2></div><p class="section-desc">O que faz parte do meu foco neste momento.</p></div>
 <div class="now-grid"><article class="now-card reveal"><small>01 — EXPERIENCE</small><h3>Desenvolvimento na Blend</h3><p>Participação na criação e evolução de soluções digitais.</p></article><article class="now-card reveal"><small>02 — BUILD</small><h3>Projetos web</h3><p>Construindo e aprimorando sites e plataformas.</p></article><article class="now-card reveal"><small>03 — LEARNING</small><h3>Base técnica</h3><p>Aprofundando programação, ferramentas e infraestrutura.</p></article></div>
 </div></section>
 <section id="skills"><div class="wrap">
