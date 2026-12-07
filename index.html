@@ -129,6 +129,20 @@ footer{padding:28px 0 35px;display:flex;justify-content:space-between;gap:15px;c
 @media(max-width:850px){.proof-grid{grid-template-columns:1fr 1fr}.process-line{grid-template-columns:1fr 1fr}.hero{grid-template-columns:1fr;padding-top:145px;gap:10px}.hero-art{min-height:340px}.about-grid{grid-template-columns:1fr}.now-grid{grid-template-columns:1fr 1fr}.learning{grid-template-columns:1fr 1fr}.section-top{display:block}.section-desc{margin-top:14px}}
 @media(max-width:620px){.proof-grid,.process-line{grid-template-columns:1fr}header{height:66px}.navlinks{display:none;position:absolute;top:66px;left:5%;right:5%;padding:18px;background:rgba(12,12,12,.98);border:1px solid var(--line);flex-direction:column;align-items:stretch;gap:17px}.navlinks.open{display:flex}.menu{display:block}.hero{min-height:auto;padding:125px 0 85px}.hero h1{font-size:clamp(2.8rem,15vw,4.6rem)}.hero-art{min-height:300px}.orbit{width:275px;height:275px}.core-box{width:145px;height:145px}.core-box span{font-size:3rem}.float-label{font-size:.48rem}.scroll-cue{bottom:25px}.project-grid,.now-grid,.learning,.courses{grid-template-columns:1fr}.project{min-height:260px}.contact{padding:32px 23px}footer{flex-direction:column}section{padding:75px 0}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* Palette update: white typography with red highlights */
+:root{--white:#fff;--muted:#fff;--blue:#e32636;--cyan:#ff303f;--violet:#e32636;--silver:#fff}
+body{color:#fff}
+.intro,.intro strong,.panel p,.section-desc,.project p,.proof-card p,.process-step p,.now-card p,.learn p,.contact p,.course,.navlinks a,.project-details summary,.project-details p,.skill,.stat span{color:#fff}
+.hero h1 .outline{-webkit-text-stroke:1px rgba(255,255,255,.9)}
+.hero h1 .chrome{background:linear-gradient(180deg,#fff 0%,#eee 24%,#fff 38%,#aaa 53%,#fff 68%,#bbb 82%,#fff 100%)}
+.brand span,.kicker,.index,.project-tag,.project-number,.project-link span,.proof-card b,.process-step:before,.now-card small,.learn b,.project-details summary:after{color:#ff303f}
+.btn-primary{background:linear-gradient(120deg,#ff303f,#c91628);color:#fff;border-color:#ff303f}
+.btn-ghost{color:#fff}
+.btn:hover{border-color:#ff303f;box-shadow:0 10px 35px rgba(255,48,63,.18)}
+.nav-cta{border-color:rgba(255,48,63,.65);color:#ff303f!important}
+.skill:hover{border-color:#ff303f;box-shadow:0 0 22px rgba(255,48,63,.16)}
+
 </style>
 </head>
 <body>
