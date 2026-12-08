@@ -2,58 +2,58 @@
 
 > **Personal portfolio repository · Work in progress**
 
-This repository contains the source code for my personal portfolio. The project is being refined as a space to document my development journey, selected work, technical interests and ongoing learning.
+This repository contains the source code and documentation for my personal portfolio. It is a space to present selected projects, describe my experience and document my progress in technology.
 
-The website is **not being announced as a finished public launch**. This repository is the working project and a place to organize the portfolio as it evolves.
+The portfolio is currently being refined and is **not being presented as a finished public launch**. Its content will evolve as projects become ready to be shared.
 
 ## About
 
-I'm Vinícius Gomes, a technology student and developer at **Blend Digital** in Brazil.
+I'm Vinícius Gomes, a technology student and developer at **Blend Digital**, in Brazil.
 
-I'm interested in web development, Python, Docker, cloud technologies, infrastructure and practical uses of AI. I learn by building, collaborating and improving projects through real-world challenges.
+I’m interested in software and web development, Python, Docker, cloud technologies and infrastructure. I enjoy learning by building, collaborating and solving practical problems.
 
-My approach is grounded in honest representation: this portfolio distinguishes professional contributions, internal projects and work that is still in progress.
+My goal is to keep developing solid technical foundations while gaining experience through real projects. I aim to describe my work accurately, making clear what is professional experience, what is internal and what is still in progress.
 
 ## Selected Work
 
 ### Blend Digital
-Professional work connected to Blend Digital's digital presence and web projects.
+Professional experience as a developer, contributing to the company's digital projects and web experiences.
 
 Website: [blenddigital.pro](https://blenddigital.pro)
 
 ### Vila Parque
-A project selected for inclusion in my portfolio. Further details will be added when the project is ready to be presented.
+A project selected for inclusion in my portfolio. Further details will be added when the work is ready to be presented.
 
 ### Gestão Blend Digital
 **Internal project · In development · Admin access only**
 
-An internal platform intended to support Blend Digital's operations and workflows. Access is restricted to authorized administrators; no public access link is provided.
+An internal management platform being developed for Blend Digital. It is not a public product, and access is restricted to authorized administrators.
 
 ## Skills & Tools
 
 - **Programming:** Python
-- **Web:** HTML, CSS and web development fundamentals
 - **Containers:** Docker
 - **Version control:** Git and GitHub
+- **Web:** HTML, CSS and web development fundamentals
 - **Exploring:** Cloud, DevOps, automation and infrastructure
 
 ## Learning
 
 - Fundação Bradesco — technology and IT courses
-- Microsoft / Azure learning paths
-- Continuous hands-on practice through projects
+- Microsoft / Azure — learning paths and cloud fundamentals
+- Continuous hands-on practice through professional and personal projects
 
-## Project Principles
+## How I Work
 
-- Keep project descriptions accurate and transparent.
-- Distinguish completed work from work in progress.
-- Respect internal project access and confidentiality.
-- Prioritize usability, responsive design and maintainable code.
-- Keep learning and improving through feedback.
+- Be transparent about experience and project status.
+- Build practical solutions and improve them through feedback.
+- Keep code and documentation organized.
+- Respect the access limits of internal projects.
+- Treat every project as an opportunity to learn and deliver better work.
 
-## Status
+## Project Status
 
-<code>IN DEVELOPMENT</code> — content, project descriptions and visual details may change as the portfolio evolves.
+`IN DEVELOPMENT` — the portfolio's content, project descriptions and visual details may change as the work progresses.
 
 ---
 
