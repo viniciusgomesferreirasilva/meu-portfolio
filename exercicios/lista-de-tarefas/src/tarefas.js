@@ -1,6 +1,6 @@
 export function adicionarTarefa(tarefas, texto) {
   const titulo = texto.trim();
-  if (!titulo) throw new Error('A tarefa precisa ter um título.');
+  if (!titulo) throw new Error('A task needs a title.');
 
   const proximoId = tarefas.reduce((maior, tarefa) => Math.max(maior, tarefa.id), 0) + 1;
   return [...tarefas, { id: proximoId, titulo, concluida: false }];
@@ -13,9 +13,10 @@ export function removerTarefa(tarefas, id) {
 export function filtrarTarefas(tarefas, filtro = 'todas') {
   if (filtro === 'pendentes') return tarefas.filter(tarefa => !tarefa.concluida);
   if (filtro === 'concluidas') return tarefas.filter(tarefa => tarefa.concluida);
-  if (filtro !== 'todas') throw new Error('Filtro inválido.');
+  if (filtro !== 'todas') throw new Error('Invalid filter.');
   return [...tarefas];
 }
+
 export function concluirTarefa(tarefas, id) {
   let encontrada = false;
   const atualizadas = tarefas.map(tarefa => {
@@ -23,7 +24,6 @@ export function concluirTarefa(tarefas, id) {
     encontrada = true;
     return { ...tarefa, concluida: true };
   });
-  if (!encontrada) throw new Error('Tarefa não encontrada.');
+  if (!encontrada) throw new Error('Task not found.');
   return atualizadas;
 }
-
