@@ -1,60 +1,25 @@
-# VG® — Vinícius Gomes | Portfolio
+# Portfólio de Vinícius Gomes
 
-> **Personal portfolio repository · Work in progress**
+> Em desenvolvimento. Este repositório documenta meus projetos e meu aprendizado em tecnologia.
 
-This repository contains the source code and documentation for my personal portfolio. It is a space to present selected projects, describe my experience and document my progress in technology.
+Sou estudante de tecnologia no Brasil e estou construindo experiência com desenvolvimento web e programação. Quero uma oportunidade de jovem aprendiz em tecnologia para aprender com uma equipe e contribuir com responsabilidade.
 
-The portfolio is currently being refined and is **not being presented as a finished public launch**. Its content will evolve as projects become ready to be shared.
+## Projetos em destaque
 
-## About
+- [Vila Parque](https://github.com/viniciusgomesferreirasilva/Vila-Parque): site estático com navegação, busca e favoritos de plantas.
+- [Arte Sobre as Cordas](https://github.com/viniciusgomesferreirasilva/arte-Sobre-as-Cordas): site institucional com páginas estáticas e interações em JavaScript; inclui verificações automatizadas.
+- [Blend Digital](https://github.com/viniciusgomesferreirasilva/Blend-Digital-): aplicação de páginas web em React e TypeScript. Consulte o README para detalhes de execução.
 
-I'm Vinícius Gomes, a technology student and developer at **Blend Digital**, in Brazil.
+## Tecnologias em estudo e uso nos projetos
 
-I’m interested in software and web development, Python, Docker, cloud technologies and infrastructure. I enjoy learning by building, collaborating and solving practical problems.
+HTML, CSS, JavaScript, React, TypeScript, Git e GitHub. As tecnologias variam conforme o projeto; cada repositório informa sua própria configuração.
 
-My goal is to keep developing solid technical foundations while gaining experience through real projects. I aim to describe my work accurately, making clear what is professional experience, what is internal and what is still in progress.
+## Como estou aprendendo
 
-## Selected Work
+Pratico criando e revisando projetos, lendo o código, registrando decisões e buscando feedback. Quando uso ferramentas de IA, trato as respostas como sugestões: reviso, adapto e preciso conseguir explicar o resultado. Os detalhes de autoria e assistência devem ser registrados em cada projeto conforme o trabalho realizado.
 
-### Blend Digital
-Professional experience as a developer, contributing to the company's digital projects and web experiences.
+## Próximos passos
 
-Website: [blenddigital.pro](https://blenddigital.pro)
+Estou trabalhando para melhorar a documentação, acrescentar testes aos projetos adequados e publicar exemplos pequenos de lógica feitos por mim.
 
-### Vila Parque
-A project selected for inclusion in my portfolio. Further details will be added when the work is ready to be presented.
-
-### Gestão Blend Digital
-**Internal project · In development · Admin access only**
-
-An internal management platform being developed for Blend Digital. It is not a public product, and access is restricted to authorized administrators.
-
-## Skills & Tools
-
-- **Programming:** Python
-- **Containers:** Docker
-- **Version control:** Git and GitHub
-- **Web:** HTML, CSS and web development fundamentals
-- **Exploring:** Cloud, DevOps, automation and infrastructure
-
-## Learning
-
-- Fundação Bradesco — technology and IT courses
-- Microsoft / Azure — learning paths and cloud fundamentals
-- Continuous hands-on practice through professional and personal projects
-
-## How I Work
-
-- Be transparent about experience and project status.
-- Build practical solutions and improve them through feedback.
-- Keep code and documentation organized.
-- Respect the access limits of internal projects.
-- Treat every project as an opportunity to learn and deliver better work.
-
-## Project Status
-
-`IN DEVELOPMENT` — the portfolio's content, project descriptions and visual details may change as the work progresses.
-
----
-
-**Vinícius Gomes** · [GitHub](https://github.com/viniciusgomesferreirasilva)
+[GitHub](https://github.com/viniciusgomesferreirasilva)
