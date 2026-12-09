@@ -1,6 +1,6 @@
 # Exercício guiado: lista de tarefas
 
-Pequeno exercício de JavaScript para praticar lógica, arrays, módulos e testes automatizados. Use como material de estudo: leia cada função, tente explicar o que faz e complete os desafios por conta própria.
+Pequeno exercício guiado de JavaScript para praticar lógica, arrays, módulos e testes automatizados. O código inicial e os testes foram preparados com assistência de IA; use-os como material de estudo, não como prova de autoria individual. Leia cada função, tente explicar o que faz e complete desafios próprios.
 
 ## Requisitos
 
@@ -21,6 +21,8 @@ npm test
 ## O que já funciona
 
 O arquivo `src/tarefas.js` contém funções para adicionar, remover e filtrar tarefas. Os testes em `test/tarefas.test.js` verificam esses comportamentos.
+
+Atualmente, os arquivos de teste contêm oito verificações iniciais. Elas ajudam a estudar os casos cobertos, mas não são uma validação completa nem demonstram que o estudante escreveu essa implementação.
 
 ## Seu desafio
 
