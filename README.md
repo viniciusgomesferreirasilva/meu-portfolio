@@ -26,4 +26,4 @@ Para cada projeto, estou identificando o estado, minha participação e o apoio 
 
 ## Material guiado de estudo
 
-- [Exercício de lista de tarefas](exercicios/lista-de-tarefas/README.md) — material de prática preparado com assistência de IA, contendo funções e testes iniciais. Ainda requer revisão e desafios feitos pelo estudante; não é apresentado como prova de autoria individual.
+- [Exercício de lista de tarefas](exercicios/lista-de-tarefas/README.md) — material guiado preparado com assistência de IA, com oito testes iniciais. Complete os desafios para demonstrar uma contribuição própria. Ainda requer revisão e desafios feitos pelo estudante; não é apresentado como prova de autoria individual.
