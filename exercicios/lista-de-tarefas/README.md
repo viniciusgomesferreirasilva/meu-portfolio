@@ -1,37 +1,34 @@
-# Exercício guiado: lista de tarefas
+# Guided exercise: task list
 
-Pequeno exercício guiado de JavaScript para praticar lógica, arrays, módulos e testes automatizados. O código inicial e os testes foram preparados com assistência de IA; use-os como material de estudo, não como prova de autoria individual. Leia cada função, tente explicar o que faz e complete desafios próprios.
+A small guided JavaScript exercise for practicing logic, arrays, modules, and automated tests. The starter code and tests were prepared with AI assistance; use them as study material, not as proof of individual authorship. Read each function, try to explain it, and complete the challenges yourself.
 
-## Requisitos
+## Requirements
 
-- Adicionar uma tarefa com texto não vazio.
-- Marcar tarefa como concluída.
-- Remover tarefa pelo identificador.
-- Filtrar tarefas por estado.
-- Cobrir os comportamentos principais com testes.
+- Add a task with a non-empty title.
+- Mark a task as complete.
+- Remove a task by ID.
+- Filter tasks by status.
+- Test the main behaviors.
 
-## Como executar
+## Run the tests
 
-Requer Node.js 20 ou superior.
+Requires Node.js 20 or later.
 
 ```bash
 npm test
 ```
 
-## O que já funciona
+## What already works
 
-O arquivo `src/tarefas.js` contém funções para adicionar, remover e filtrar tarefas. Os testes em `test/tarefas.test.js` verificam esses comportamentos.
+`src/tarefas.js` contains functions to add, remove, and filter tasks. The test files contain eight starter checks. They help study the covered cases but are not a complete validation and do not show that the student wrote the implementation.
 
-Atualmente, os arquivos de teste contêm oito verificações iniciais. Elas ajudam a estudar os casos cobertos, mas não são uma validação completa nem demonstram que o estudante escreveu essa implementação.
+## Your challenge
 
-## Seu desafio
+1. Implement `concluirTarefa(tarefas, id)` without changing the original array.
+2. Add tests for completing a task, a missing ID, and an invalid filter.
+3. Build a simple HTML screen to add, complete, and remove tasks.
+4. If you use AI assistance, record what it suggested, what you changed, and what you can explain.
 
-1. Implemente `concluirTarefa(tarefas, id)` sem alterar o array original.
-2. Acrescente testes para concluir uma tarefa, id inexistente e filtro inválido.
-3. Faça uma tela HTML simples para criar, concluir e remover tarefas.
-4. Se usar assistência de IA, anote o que ela sugeriu, o que você modificou e o que consegue explicar.
+## Transparency
 
-## Transparência
-
-Este material foi preparado como ponto de partida de estudo. Antes de apresentá-lo como trabalho próprio, complete os desafios, revise o código e descreva com precisão as partes que você implementou.
-
+This is a guided starter exercise. Before presenting it as your own work, complete the challenges, review the code, and describe accurately which parts you implemented.
