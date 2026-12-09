@@ -20,7 +20,7 @@ Para cada projeto, estou identificando o estado, minha participação e o apoio 
 
 ## Próximos passos
 
-- Completar um exercício independente de lógica e publicar depois de revisar.
+- Completar e revisar o [exercício guiado de lista de tarefas](exercicios/lista-de-tarefas/README.md), e acrescentar uma melhoria própria que eu consiga explicar.
 - Acrescentar capturas atuais e autorizadas.
 - Pedir feedback de uma pessoa e registrar o que aprendi.
 
