@@ -1,0 +1,24 @@
+name: Teste do exercício de JavaScript
+
+on:
+  push:
+    paths:
+      - "exercicios/lista-de-tarefas/**"
+      - ".github/workflows/test-exercicio.yml"
+  pull_request:
+    paths:
+      - "exercicios/lista-de-tarefas/**"
+      - ".github/workflows/test-exercicio.yml"
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: exercicios/lista-de-tarefas
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm test
