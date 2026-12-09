@@ -23,3 +23,7 @@ Para cada projeto, estou identificando o estado, minha participação e o apoio 
 - Completar um exercício independente de lógica e publicar depois de revisar.
 - Acrescentar capturas atuais e autorizadas.
 - Pedir feedback de uma pessoa e registrar o que aprendi.
+
+## Material guiado de estudo
+
+- [Exercício de lista de tarefas](exercicios/lista-de-tarefas/README.md) — material de prática preparado com assistência de IA, contendo funções e testes iniciais. Ainda requer revisão e desafios feitos pelo estudante; não é apresentado como prova de autoria individual.
