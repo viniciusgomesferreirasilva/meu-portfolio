@@ -1,29 +1,29 @@
-# Portfólio de Vinícius Gomes
+# Vinícius Gomes — Portfolio
 
-Repositório em desenvolvimento para organizar projetos de estudo e prática em tecnologia.
+This repository is in progress and organizes technology projects and practice work.
 
-Sou estudante de tecnologia no Brasil e tenho interesse em uma oportunidade de jovem aprendiz em tecnologia. Os projetos abaixo têm origens e estados diferentes; consulte cada README para contexto e instruções.
+I am a technology student in Brazil interested in an entry-level technology apprenticeship. The projects below have different origins and statuses; check each README for context and setup instructions.
 
-## Projetos
+## Projects
 
-- [Vila Parque](https://github.com/viniciusgomesferreirasilva/Vila-Parque): site estático com filtros, busca e favoritos.
-- [Arte Sobre as Cordas](https://github.com/viniciusgomesferreirasilva/arte-Sobre-as-Cordas): site com dez páginas e verificações automatizadas descritas no README.
-- [VG Currículos IA](https://github.com/viniciusgomesferreirasilva/VG-curr-culos-IA): aplicação web experimental com integração a Google Gemini.
+- [Vila Parque](https://github.com/viniciusgomesferreirasilva/Vila-Parque) — static website with search, filters, and saved favorites.
+- [Arte Sobre as Cordas](https://github.com/viniciusgomesferreirasilva/arte-Sobre-as-Cordas) — website with ten pages and documented automated checks.
+- [VG Currículos IA](https://github.com/viniciusgomesferreirasilva/VG-curr-culos-IA) — experimental web app integrated with Google Gemini.
 
-## Tecnologias encontradas nos projetos
+## Technologies found in these projects
 
-HTML, CSS, JavaScript, React e TypeScript. Estou estudando essas tecnologias; esta lista não representa certificação ou domínio profissional.
+HTML, CSS, JavaScript, React, and TypeScript. I am studying these technologies; this list does not mean professional proficiency.
 
-## Como apresentar meu trabalho
+## How I present my work
 
-Para cada projeto, estou identificando o estado, minha participação e o apoio de ferramentas de IA. Só devo afirmar que escrevi ou entendo uma parte quando consigo mostrá-la e explicá-la.
+I identify each project's status, my contribution, and any AI assistance. I only claim to have written or understand code that I can explain.
 
-## Próximos passos
+## Next steps
 
-- Completar e revisar o [exercício guiado de lista de tarefas](exercicios/lista-de-tarefas/README.md), e acrescentar uma melhoria própria que eu consiga explicar.
-- Acrescentar capturas atuais e autorizadas.
-- Pedir feedback de uma pessoa e registrar o que aprendi.
+- Complete and review the [guided task-list exercise](exercicios/lista-de-tarefas/README.md), then add an original improvement I can explain.
+- Add current, authorized screenshots.
+- Ask someone to review a change and record what I learned.
 
-## Material guiado de estudo
+## Guided study material
 
-- [Exercício de lista de tarefas](exercicios/lista-de-tarefas/README.md) — material guiado preparado com assistência de IA, com oito testes iniciais. Complete os desafios para demonstrar uma contribuição própria. Ainda requer revisão e desafios feitos pelo estudante; não é apresentado como prova de autoria individual.
+- [Task-list exercise](exercicios/lista-de-tarefas/README.md) — AI-assisted starter material with eight initial tests. Complete the challenges to demonstrate your own contribution.
