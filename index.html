@@ -1,34 +1,165 @@
 <!doctype html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Technology project portfolio by Vinícius Gomes.">
-<title>Vinícius Gomes | Portfolio</title>
-<style>
-:root{font-family:system-ui,sans-serif;color:#172033;background:#f4f6fa;line-height:1.6}
-body{max-width:980px;margin:auto;padding:24px}
-header,section,article{background:#fff;border:1px solid #d9e1ed;border-radius:14px;padding:24px;margin:16px 0}
-h1,h2,h3{line-height:1.2}a{color:#064fa5}.tag{display:inline-block;margin:4px;padding:4px 12px;background:#edf4ff;border-radius:20px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
-.note{border-left:4px solid #d49b00;padding-left:12px}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio de projetos e estudos em tecnologia de Vinícius Gomes.">
+  <meta name="theme-color" content="#080808">
+  <title>Vinícius Gomes | Portfólio</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080808;
+      --panel: #111111;
+      --panel-2: #151515;
+      --text: #f4f4f4;
+      --muted: #b8b8b8;
+      --line: #303030;
+      --accent: #e53945;
+      --max: 1040px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+      background: var(--bg);
+      color: var(--text);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; min-width: 320px; background: var(--bg); }
+    a { color: var(--text); text-decoration-color: var(--accent); text-underline-offset: 4px; }
+    a:hover, a:focus-visible { color: #ff7b83; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .wrap { width: min(calc(100% - 40px), var(--max)); margin: 0 auto; }
+    .topbar { border-bottom: 1px solid var(--line); }
+    .topbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 64px; }
+    .brand { font-size: .86rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    .brand span, .eyebrow, .accent { color: var(--accent); }
+    nav { display: flex; flex-wrap: wrap; gap: 18px; }
+    nav a { color: var(--muted); font-size: .88rem; text-decoration: none; }
+    header.hero { padding: clamp(64px, 10vw, 112px) 0 72px; }
+    .eyebrow { font: 700 .75rem/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { max-width: 800px; margin: 18px 0; font-size: clamp(2.7rem, 8vw, 5.6rem); line-height: .99; letter-spacing: -.065em; }
+    h1 .line { display: block; color: var(--muted); }
+    .intro { max-width: 680px; color: var(--muted); font-size: clamp(1rem, 2vw, 1.18rem); }
+    .terminal { margin-top: 32px; max-width: 720px; overflow: hidden; border: 1px solid var(--line); border-radius: 10px; background: #0d0d0d; }
+    .terminal-head { display: flex; align-items: center; gap: 7px; padding: 12px 16px; border-bottom: 1px solid var(--line); color: var(--muted); font: .75rem ui-monospace, monospace; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: #555; }
+    .terminal-body { padding: 18px; color: #ddd; font: .86rem/1.9 ui-monospace, SFMono-Regular, Menlo, monospace; overflow-wrap: anywhere; }
+    .prompt { color: var(--accent); }
+    section { padding: 34px 0; border-top: 1px solid var(--line); }
+    h2 { margin: 0 0 22px; font-size: clamp(1.5rem, 4vw, 2rem); letter-spacing: -.035em; }
+    .muted { color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    article { min-width: 0; padding: 22px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
+    article:hover { border-color: #686868; }
+    article h3 { margin: 0 0 10px; font-size: 1.12rem; }
+    article p { margin: 0 0 18px; color: var(--muted); }
+    .status { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 14px; color: #d0d0d0; font: .72rem ui-monospace, monospace; text-transform: uppercase; letter-spacing: .08em; }
+    .status::before { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); content: ""; }
+    .links { display: flex; flex-wrap: wrap; gap: 16px; font-size: .9rem; }
+    .skills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .skill { padding: 6px 10px; border: 1px solid var(--line); border-radius: 5px; color: #e8e8e8; background: var(--panel-2); font-size: .84rem; }
+    .note { padding: 16px 18px; border-left: 3px solid var(--accent); background: #111; color: var(--muted); }
+    footer { padding: 28px 0 44px; border-top: 1px solid var(--line); color: var(--muted); font-size: .82rem; }
+    @media (max-width: 680px) {
+      .wrap { width: min(calc(100% - 28px), var(--max)); }
+      .topbar-inner { align-items: flex-start; flex-direction: column; padding: 15px 0; }
+      nav { gap: 12px; }
+      .grid { grid-template-columns: 1fr; }
+      header.hero { padding-top: 58px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
 </head>
 <body>
-<header>
-<h1>Vinícius Gomes</h1>
-<p>Technology student in Brazil, learning web development and programming through practical projects. Seeking an entry-level technology apprenticeship.</p>
-<p><a href="https://github.com/viniciusgomesferreirasilva">My GitHub</a></p>
-<span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">React</span><span class="tag">TypeScript</span>
-<p class="note">These technologies appear in my repositories and are still in study; this list does not claim professional proficiency.</p>
-</header>
-<main>
-<section><h2>Projects</h2><div class="grid">
-<article><h3>Vila Parque</h3><p>Presentation website with plant search, filters, and saved favorites. The search and favorites logic is written in JavaScript.</p><p><a href="https://github.com/viniciusgomesferreirasilva/Vila-Parque">Repository</a> · <a href="https://viniciusgomesferreirasilva.github.io/Vila-Parque/">Live site</a></p></article>
-<article><h3>Arte Sobre as Cordas</h3><p>Institutional website with static pages, interactions, and documented automated checks.</p><p><a href="https://github.com/viniciusgomesferreirasilva/arte-Sobre-as-Cordas">Repository</a></p></article>
-<article><h3>VG Currículos IA</h3><p>Experimental web application exploring AI support for resume and interview preparation. Check its README for current status and setup requirements.</p><p><a href="https://github.com/viniciusgomesferreirasilva/VG-curr-culos-IA">Repository</a></p></article>
-</div></section>
-<section><h2>How I present my work</h2><p>The repositories have different origins and levels of contribution. I review each README and the code before describing my work. When AI tools are involved, I explain the assistance received and the changes I reviewed.</p><p>The <a href="https://github.com/viniciusgomesferreirasilva/meu-portfolio/tree/main/exercicios/lista-de-tarefas">guided task-list exercise</a> is AI-assisted study material. Review the code and complete the challenges before presenting it as evidence of your skills.</p></section>
-<section><h2>Contact</h2><p><a href="https://github.com/viniciusgomesferreirasilva">GitHub</a></p></section>
-</main>
-<footer><small>Portfolio in progress. Updated December 2026.</small></footer>
-</body></html>
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#inicio" aria-label="Vinícius Gomes, início">VG<span>.</span></a>
+      <nav aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a>
+        <a href="#conhecimentos">Conhecimentos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </div>
+
+  <header class="hero wrap" id="inicio">
+    <div class="eyebrow">Portfólio · Tecnologia em construção</div>
+    <h1>Vinícius Gomes<span class="line">Desenvolvimento em prática.</span></h1>
+    <p class="intro">Estudante de tecnologia no Brasil, desenvolvendo conhecimentos em programação e web por meio de projetos práticos. Em busca de uma oportunidade de entrada na área de tecnologia.</p>
+    <div class="terminal" aria-label="Resumo do perfil em estilo de terminal">
+      <div class="terminal-head"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span>VG_PROFILE.exe</span></div>
+      <div class="terminal-body">
+        <div><span class="prompt">C:\\VG&gt;</span> objetivo</div>
+        <div>Aprender, construir, testar e evoluir.</div>
+        <div><span class="prompt">C:\\VG&gt;</span> foco_atual</div>
+        <div>Python · Desenvolvimento web · Docker · Fundamentos de cloud</div>
+        <div><span class="prompt">C:\\VG&gt;</span> status</div>
+        <div>Em desenvolvimento contínuo<span class="accent">_</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="projetos">
+      <div class="eyebrow">01 / Trabalho prático</div>
+      <h2>Projetos selecionados</h2>
+      <div class="grid">
+        <article>
+          <div class="status">Projeto web · Site multipágina</div>
+          <h3>Arte Sobre as Cordas</h3>
+          <p>Site institucional com páginas estáticas, interações em JavaScript e verificações automatizadas de conteúdo, configuração e segurança.</p>
+          <div class="links"><a href="https://github.com/viniciusgomesferreirasilva/arte-Sobre-as-Cordas">Código e documentação</a></div>
+        </article>
+        <article>
+          <div class="status">Projeto web · HTML, CSS e JS</div>
+          <h3>Vila Parque</h3>
+          <p>Site de apresentação com busca de plantas, filtros por categoria, favoritos salvos no navegador e galeria de imagens.</p>
+          <div class="links"><a href="https://github.com/viniciusgomesferreirasilva/Vila-Parque">Código</a><a href="https://viniciusgomesferreirasilva.github.io/Vila-Parque/">Demonstração existente</a></div>
+        </article>
+        <article>
+          <div class="status">Experimental · Em desenvolvimento</div>
+          <h3>VG Currículos IA</h3>
+          <p>Aplicação experimental com React, TypeScript e integração com Google Gemini para explorar apoio à preparação de currículos e entrevistas.</p>
+          <div class="links"><a href="https://github.com/viniciusgomesferreirasilva/VG-curr-culos-IA">Código e requisitos</a></div>
+        </article>
+        <article>
+          <div class="status">Projeto relacionado à Blend Digital</div>
+          <h3>Blend Digital</h3>
+          <p>Repositório de aplicação web com React, TypeScript e Vite. Consulte o histórico para identificar as contribuições específicas.</p>
+          <div class="links"><a href="https://github.com/viniciusgomesferreirasilva/Blend-Digital-">Repositório</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="conhecimentos">
+      <div class="eyebrow">02 / Ferramentas e estudos</div>
+      <h2>Conhecimentos em desenvolvimento</h2>
+      <div class="skills">
+        <span class="skill">Python</span><span class="skill">HTML</span><span class="skill">CSS</span>
+        <span class="skill">JavaScript</span><span class="skill">React</span><span class="skill">TypeScript</span>
+        <span class="skill">Git e GitHub</span><span class="skill">Docker</span><span class="skill">Microsoft Azure · estudos</span>
+      </div>
+      <p class="note">Estas são tecnologias com as quais tenho contato em estudos ou projetos. A lista não representa domínio avançado nem certificações profissionais. Também realizo cursos livres pela Fundação Bradesco.</p>
+    </section>
+
+    <section id="sobre">
+      <div class="eyebrow">03 / Perfil</div>
+      <h2>Aprender fazendo.</h2>
+      <p class="muted">Estou no início da minha trajetória profissional em tecnologia. Procuro fortalecer fundamentos, entender o código que utilizo, documentar decisões e validar o funcionamento dos projetos. Quero crescer com orientação, prática e responsabilidade.</p>
+      <p class="muted">Os projetos têm origens e níveis de participação diferentes. Apresento cada um com seu contexto e não reivindico autoria de partes que não consigo explicar.</p>
+    </section>
+
+    <section id="contato">
+      <div class="eyebrow">04 / Conexão</div>
+      <h2>Vamos conversar?</h2>
+      <p class="muted">Para conhecer meus projetos e acompanhar minha evolução:</p>
+      <div class="links"><a href="https://github.com/viniciusgomesferreirasilva">GitHub</a></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">Vinícius Gomes · Portfólio em evolução · 2026</div>
+  </footer>
+</body>
+</html>
