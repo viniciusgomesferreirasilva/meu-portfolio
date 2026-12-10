@@ -1,29 +1,45 @@
 # Vinícius Gomes — Portfolio
 
-This repository is in progress and organizes technology projects and practice work.
+A static, terminal-inspired portfolio for presenting selected projects, current skills, and learning goals.
 
-I am a technology student in Brazil interested in an entry-level technology apprenticeship. The projects below have different origins and statuses; check each README for context and setup instructions.
+**Live preview:** the repository's Pages deployment depends on GitHub Pages being enabled and correctly configured. If it is unavailable, run the site locally using the steps below.
 
-## Projects
+## Preview locally
 
-- [Vila Parque](https://github.com/viniciusgomesferreirasilva/Vila-Parque) — static website with search, filters, and saved favorites.
-- [Arte Sobre as Cordas](https://github.com/viniciusgomesferreirasilva/arte-Sobre-as-Cordas) — website with ten pages and documented automated checks.
-- [VG Currículos IA](https://github.com/viniciusgomesferreirasilva/VG-curr-culos-IA) — experimental web app integrated with Google Gemini.
+No build step or package installation is required.
 
-## Technologies found in these projects
+```bash
+python -m http.server 4173
+```
 
-HTML, CSS, JavaScript, React, and TypeScript. I am studying these technologies; this list does not mean professional proficiency.
+Open `http://localhost:4173` in your browser. You can also use another static HTTP server.
 
-## How I present my work
+## Selected projects
 
-I identify each project's status, my contribution, and any AI assistance. I only claim to have written or understand code that I can explain.
+- [VG Currículos IA](https://github.com/viniciusgomesferreirasilva/VG-curr-culos-IA) — experimental React and TypeScript application; review its known limitations before use.
+- [Arte Sobre as Cordas](https://github.com/viniciusgomesferreirasilva/arte-Sobre-as-Cordas) — multi-page institutional website with documented checks.
+- [Vila Parque](https://github.com/viniciusgomesferreirasilva/Vila-Parque) — website with search, filters, favorites, and presentation materials.
+- [GG Barbearia](https://github.com/viniciusgomesferreirasilva/GG-Barbearia) — interface prototype.
 
-## Next steps
+## Technologies
 
-- Complete and review the [guided task-list exercise](exercicios/lista-de-tarefas/README.md), then add an original improvement I can explain.
-- Add current, authorized screenshots.
-- Ask someone to review a change and record what I learned.
+HTML, CSS, JavaScript, React, TypeScript, Python, Git, Docker, and introductory Microsoft Azure study. Experience varies by technology; this list is not a claim of advanced proficiency.
 
-## Guided study material
+## Repository structure
 
-- [Task-list exercise](exercicios/lista-de-tarefas/README.md) — AI-assisted starter material with eight initial tests. Complete the challenges to demonstrate your own contribution.
+- `index.html` — responsive portfolio page.
+- `exercicios/lista-de-tarefas/` — guided JavaScript learning exercise with tests.
+- `.github/workflows/` — automated checks and the existing Pages deployment workflow.
+
+## Quality and transparency
+
+Projects have different origins, statuses, and levels of personal contribution. Check each repository for its setup instructions and limitations. Only work I can explain and demonstrate should be treated as evidence of my skills.
+
+The guided task-list exercise began as study material. Complete the challenges and add an original improvement before presenting it as an independent project.
+
+## Current improvement goals
+
+- Add current screenshots that are authorized for publication.
+- Keep project status and setup instructions accurate.
+- Expand tests where the project has stable, testable behavior.
+- Record meaningful changes and what was learned from them.
