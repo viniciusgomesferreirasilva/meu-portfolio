@@ -2,7 +2,7 @@
 
 A static, terminal-inspired portfolio for presenting selected projects, current skills, and learning goals.
 
-**Live preview:** the repository's Pages deployment depends on GitHub Pages being enabled and correctly configured. If it is unavailable, run the site locally using the steps below.
+**Preview:** this repository is configured for local preview only. It does not require GitHub Pages, paid hosting, or an external deployment service.
 
 ## Preview locally
 
