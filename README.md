@@ -1,29 +1,37 @@
-# Vinícius Gomes — Portfolio
+# Portfólio — Vinícius Gomes
 
-This repository is in progress and organizes technology projects and practice work.
+Repositório de apresentação dos meus estudos e projetos em tecnologia. O foco é mostrar trabalhos práticos, explicar o contexto de cada projeto e registrar minha evolução no desenvolvimento web e na programação.
 
-I am a technology student in Brazil interested in an entry-level technology apprenticeship. The projects below have different origins and statuses; check each README for context and setup instructions.
+## Visualizar localmente
 
-## Projects
+Não é necessário GitHub Pages, hospedagem paga ou serviço externo.
 
-- [Vila Parque](https://github.com/viniciusgomesferreirasilva/Vila-Parque) — static website with search, filters, and saved favorites.
-- [Arte Sobre as Cordas](https://github.com/viniciusgomesferreirasilva/arte-Sobre-as-Cordas) — website with ten pages and documented automated checks.
-- [VG Currículos IA](https://github.com/viniciusgomesferreirasilva/VG-curr-culos-IA) — experimental web app integrated with Google Gemini.
+1. Clone ou baixe este repositório.
+2. Abra o arquivo `index.html` em um navegador.
 
-## Technologies found in these projects
+A página é estática e não possui etapa de build.
 
-HTML, CSS, JavaScript, React, and TypeScript. I am studying these technologies; this list does not mean professional proficiency.
+## Projetos apresentados
 
-## How I present my work
+- [Arte Sobre as Cordas](https://github.com/viniciusgomesferreirasilva/arte-Sobre-as-Cordas) — site institucional multipágina com verificações automatizadas documentadas.
+- [Vila Parque](https://github.com/viniciusgomesferreirasilva/Vila-Parque) — site com busca, filtros e favoritos.
+- [VG Currículos IA](https://github.com/viniciusgomesferreirasilva/VG-curr-culos-IA) — aplicação experimental com React, TypeScript e integração com Google Gemini.
+- [Blend Digital](https://github.com/viniciusgomesferreirasilva/Blend-Digital-) — aplicação web com React, TypeScript e Vite.
 
-I identify each project's status, my contribution, and any AI assistance. I only claim to have written or understand code that I can explain.
+Cada projeto possui seu próprio README com informações de execução, tecnologias e limitações. Os projetos têm origens e níveis de participação diferentes; consulte o histórico e a documentação antes de atribuir contribuições específicas.
 
-## Next steps
+## Tecnologias apresentadas
 
-- Complete and review the [guided task-list exercise](exercicios/lista-de-tarefas/README.md), then add an original improvement I can explain.
-- Add current, authorized screenshots.
-- Ask someone to review a change and record what I learned.
+As tecnologias listadas na página são aquelas com as quais tenho contato em estudos ou projetos. A lista não representa domínio avançado ou certificação profissional.
 
-## Guided study material
+## Critérios de atualização
 
-- [Task-list exercise](exercicios/lista-de-tarefas/README.md) — AI-assisted starter material with eight initial tests. Complete the challenges to demonstrate your own contribution.
+- Manter somente funcionalidades e projetos que possam ser verificados.
+- Não inventar métricas, resultados ou experiência.
+- Identificar claramente projetos experimentais e materiais de estudo.
+- Atualizar a documentação quando a implementação mudar.
+- Não publicar dados pessoais, credenciais ou informações de clientes.
+
+## Status
+
+Portfólio estático em evolução. A visualização local funciona sem dependências ou hospedagem.
